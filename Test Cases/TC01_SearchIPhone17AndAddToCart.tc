@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Search for iPhone 17 on Amazon.eg, verify product name and price, add to cart, and verify price in cart</description>
+   <name>TC01_SearchIPhone17AndAddToCart</name>
+   <tag>amazon,iphone,cart</tag>
+   <testCaseGuid>tc01-iphone17-guid</testCaseGuid>
+</TestCaseEntity>

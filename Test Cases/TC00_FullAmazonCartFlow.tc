@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Complete end-to-end test: Open Amazon.eg, search iPhone 17, check details, add to cart, search AirPods, check details, add to cart, assert all prices and total</description>
+   <name>TC00_FullAmazonCartFlow</name>
+   <tag>amazon,e2e,cart,prices</tag>
+   <testCaseGuid>tc00-full-flow-guid</testCaseGuid>
+</TestCaseEntity>

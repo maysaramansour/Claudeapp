@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project>
+   <projectInformation>
+      <entry key="Name" value="AmazonEgCartAutomation"/>
+      <entry key="Description" value="Automates Amazon.eg: search products, verify details, add to cart, and assert prices"/>
+   </projectInformation>
+   <folderStructure>
+      <folder name="Object Repository"/>
+      <folder name="Test Cases"/>
+      <folder name="Test Suites"/>
+      <folder name="Keywords"/>
+      <folder name="Profiles"/>
+      <folder name="Data Files"/>
+   </folderStructure>
+</Project>

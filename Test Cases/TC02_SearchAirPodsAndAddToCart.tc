@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Search for Apple AirPods on Amazon.eg, verify product name and price, add to cart</description>
+   <name>TC02_SearchAirPodsAndAddToCart</name>
+   <tag>amazon,airpods,cart</tag>
+   <testCaseGuid>tc02-airpods-guid</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description>Default execution profile for Amazon.eg cart automation</description>
+   <name>default</name>
+   <tag></tag>
+   <defaultProfile>true</defaultProfile>
+   <GlobalVariableEntity>
+      <defaultValue>'https://www.amazon.eg'</defaultValue>
+      <description>Amazon Egypt base URL</description>
+      <initValue>'https://www.amazon.eg'</initValue>
+      <name>baseUrl</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <defaultValue>'Chrome'</defaultValue>
+      <description>Browser to use for testing</description>
+      <initValue>'Chrome'</initValue>
+      <name>browser</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <defaultValue>30</defaultValue>
+      <description>Default timeout in seconds for waiting operations</description>
+      <initValue>30</initValue>
+      <name>timeout</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <defaultValue>0</defaultValue>
+      <description>Stored iPhone 17 price for cross-test-case assertions</description>
+      <initValue>0</initValue>
+      <name>iPhone17Price</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <defaultValue>''</defaultValue>
+      <description>Stored iPhone 17 product name</description>
+      <initValue>''</initValue>
+      <name>iPhone17Name</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <defaultValue>0</defaultValue>
+      <description>Stored AirPods price for cross-test-case assertions</description>
+      <initValue>0</initValue>
+      <name>airPodsPrice</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <defaultValue>''</defaultValue>
+      <description>Stored AirPods product name</description>
+      <initValue>''</initValue>
+      <name>airPodsName</name>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>
